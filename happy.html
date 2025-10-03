@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Boyfriend's Day</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Canvas styling */
+    #confetti {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none; /* clicks pass through */
+      z-index: 0; /* behind text/buttons */
+    }
+
+    h1, button {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="stageText">💖 Happy Boyfriend's Day MY Jikkkiiii 💖</h1>
+
+  <button id="musicBtn">Play our all time fav Music 🎵</button>
+  <button id="nextBtn">Now click here( something special for you BEO) ✉️</button>
+
+  <audio id="audio" src="song.mp3" loop></audio>
+
+  <!-- Canvas for hearts -->
+  <canvas id="confetti"></canvas>
+
+  <!-- Link external script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
+
+

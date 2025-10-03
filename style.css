@@ -1,0 +1,66 @@
+/* General body styles for all pages */
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+/* Links */
+a {
+  color: #ff6b6b;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* Letter text */
+.letter {
+  max-width: 600px;
+  text-align: left;
+  line-height: 1.6;
+}
+
+/* ------------------ */
+/* Letter page specific styles */
+/* ------------------ */
+body.letter-page {
+  background: url('your-picture.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white; /* make text readable on image */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 100vh;
+}
+
+body.letter-page .letter {
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent box */
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 20px;
+  font-size: 1.3em;
+}
+
+body.letter-page a {
+  color: #ff6b6b;
+  font-size: 20px;
+  text-decoration: none;
+  margin-top: 20px;
+  display: inline-block;
+}
+
